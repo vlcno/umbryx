@@ -1174,7 +1174,7 @@ function openFromNote(origin, open) {
 }
 
 function openFromLink(link) {
-  let url = null;
+  let url;
   try { url = new URL(link); } catch { return; }
   const kind = url.searchParams.get('k');
   const id = String(url.searchParams.get('i') || '').slice(0, 80);
