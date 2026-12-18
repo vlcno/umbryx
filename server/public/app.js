@@ -6754,7 +6754,7 @@ async function startMicTest() {
   const keep = { inputId: settings.inputId, noiseMode: settings.noiseMode, echoCancellation: settings.echoCancellation, autoGainControl: settings.autoGainControl };
   // The dialog's choices, not yet saved, for the test
   Object.assign(settings, { inputId: $('#setInput').value, noiseMode: $('#setNoiseMode').value, echoCancellation: $('#setEcho').checked, autoGainControl: $('#setGain').checked });
-  let captured = null;
+  let captured;
   try { captured = await openMic(); } finally { Object.assign(settings, keep); }
   if (!captured) { toast(micHelp(), 7000); return; }
   let clean = null;
