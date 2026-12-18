@@ -6620,7 +6620,7 @@ $('#spotifyConnect').addEventListener('click', async () => {
   $('#spotifyConnect').disabled = true;
   $('#spotifyState').textContent = 'Finish in your browser…';
   $('#spotifyProblem').hidden = true;
-  let result = null;
+  let result;
   try { result = await appShell.spotifyConnect(state.server.spotifyClientId); } catch { result = { problem: 'Spotify could not be connected.' }; }
   renderActivitySettings(null, result && result.problem);
 });
