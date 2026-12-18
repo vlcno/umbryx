@@ -5164,7 +5164,7 @@ function gpuAdvice() {
 async function hardwareCodecs(width, height, fps, bitrate) {
   const found = [];
   if (!navigator.mediaCapabilities || !navigator.mediaCapabilities.encodingInfo || !window.RTCRtpSender) return found;
-  let sendable = [];
+  let sendable;
   try { sendable = RTCRtpSender.getCapabilities('video').codecs.map((c) => c.mimeType.toLowerCase()); } catch { return found; }
   for (const mime of GPU_CODECS) {
     if (!sendable.includes(mime.toLowerCase())) continue;
