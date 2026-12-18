@@ -450,7 +450,7 @@ function removeQuietly(target) {
 
 // What an earlier start left behind: updates since installed, or half-finished downloads.
 function tidyUpdates() {
-  let names = [];
+  let names;
   try { names = fs.readdirSync(UPDATE_DIR); } catch { return; }
   for (const name of names) {
     const hit = name.match(/^(?:app|full)-(\d+\.\d+\.\d+)(?:\.bin|\.zip)?$/);
