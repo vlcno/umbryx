@@ -581,7 +581,6 @@ html.resting .plate-art, html.resting .plate-art::before, html.resting .plate-ar
 .att.video { width: min(560px, 100%); }
 .att-image { display: block; padding: 0; border: 0; background: none; cursor: zoom-in; }
 .att-image img { display: block; max-width: 100%; max-height: 420px; border-radius: 8px; background: var(--raised); }
-.att-audio { display: block; width: min(420px, 100%); margin-top: 6px; }
 /* audio player */
 .ap { position: relative; display: grid; gap: 8px; width: min(430px, 100%); margin-top: 6px; padding: 12px 14px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--raised); }
 .ap audio { display: none; }
