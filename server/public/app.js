@@ -5411,7 +5411,7 @@ function explainShareHdr() {
 async function loadShareSources() {
   const grid = $('#shGrid');
   grid.replaceChildren(h('div', { class: 'chan-empty', text: 'Finding your screens and windows…' }));
-  let data = null;
+  let data;
   try { data = await appShell.shareSources(); } catch { data = null; }
   if (!data || !Array.isArray(data.sources)) { grid.replaceChildren(h('div', { class: 'chan-empty', text: 'Could not list your screens and windows.' })); return; }
   shareHdrOk = data.hdrScreensConverted !== false;
