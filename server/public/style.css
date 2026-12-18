@@ -449,9 +449,6 @@ a { color: var(--accent); }
 .up-card.busy .up-acts { display: none; }
 .up-card.busy .up-thumb { opacity: .5; }
 .up-bar { position: absolute; left: 0; bottom: 0; height: 3px; background: var(--accent); transition: width .15s; }
-.chip { position: relative; display: inline-flex; align-items: center; gap: 6px; max-width: 300px; padding: 4px 4px 4px 10px; border-radius: 8px; background: var(--raised); border: 1px solid var(--line); font-size: 13px; overflow: hidden; }
-.chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.chip.busy { padding-right: 10px; }
 
 /* friends */
 .friends-view { flex: 1; min-height: 0; overflow-y: auto; padding: 20px; }
