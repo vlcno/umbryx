@@ -1544,7 +1544,7 @@ let shareChoice = null;   // { origin, id, name, audio, at }
 function takeShareChoice(url) {
   const choice = shareChoice;
   shareChoice = null;
-  let origin = '';
+  let origin;
   try { origin = new URL(url).origin; } catch { return null; }
   return choice && choice.origin === origin && Date.now() - choice.at < 20000 ? choice : null;
 }
